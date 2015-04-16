@@ -3,9 +3,9 @@ Anders als sonst: _Statify_ kommt ohne einer gewöhnlichen Seite mit Optionen au
 
 ### Zeitraum der Aufbewahrung
 
-Statistikdaten bewahrt _Statify_ lediglich für eine begrenzte Anzahl an Tagen auf: 2 Wochen sind als Standard definiert, Intervalle bis zu einem Jahr sind als Option verfügbar.
+Statistikdaten bewahrt _Statify_ lediglich für eine begrenzte Anzahl an Tagen auf: 2 Wochen sind als Standard festgelegt, Zeitintervalle bis zu einem Jahr sind als Option verfügbar.
 
-Per Default protokolliert das Statistik-Plugin also 2 Wochen zurück, Einträge älteres Datums werden zugunsten der Datenbankschonung gelöscht. Dazu kontrolliert ein täglicher Cronjob das Alter des Datenbestandes.
+Per Default protokolliert das Statistik-Plugin also 2 Wochen zurück, Einträge älteres Datums werden zugunsten der Datenbankschonung gelöscht. Dazu kontrolliert ein täglicher Cronjob das Alter des Datenbestandes und handelt bei Bedarf.
 
 
 ### Anzahl der Einträge in der Bestenliste
