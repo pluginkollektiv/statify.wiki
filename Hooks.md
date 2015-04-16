@@ -1,9 +1,9 @@
-Hooks (oder auch _Filter_ genannt) erlauben es dem Nutzer, den Funktionsumfang eines WordPress-Plugins zu erweitern. Nachfolgende Hooks sind in _Statify_ hinterlegt und lassen sich via Code ansprechen:
+Hooks (auch _Filter_ genannt) erlauben es dem Nutzer, den Funktionsumfang eines WordPress-Plugins zu erweitern. Nachfolgende Hooks sind in _Statify_ hinterlegt und lassen sich via Code ansprechen:
 
 
 ### statify_skip_tracking
 
-Benutzerdefinierte Steuerung der Zählung von Seitenaufrufen abhängig z.B. vom Seitentyp und Nutzerrechten. Auf diese Weise lassen sich bestimmte Blogseiten von der Zählung ausschliessen.
+Benutzerdefinierte Steuerung der Zählung von Seitenaufrufen abhängig z.B. vom Seitentyp und/oder Nutzerrechten. Auf diese Weise lassen sich bestimmte Blogseiten von der Zählung ausschliessen.
 
 Exemplarischer Code:
 ```php
