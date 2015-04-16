@@ -1,0 +1,3 @@
+* Um die Ausführungszeit des Dashboard-Widgets gering zu halten, werden dargestellte Statistikdaten für 4 Minuten zwischengespeichert.
+* Nur Administratoren dürfen das _Statify_ Dashboard-Widget sehen bzw. bearbeiten. Der Zugriff auf Statistiken können via Hook [statify__user_can_see_stats](https://gist.github.com/sergejmueller/1ce0482c277508d8327e) gesteuert werden.
+* Es ist mit einem Zuwachs der Datenbankmenge zu rechnen, da alle Statistikwerte in der lokalen WordPress-Datenbank gesammelt werden.
