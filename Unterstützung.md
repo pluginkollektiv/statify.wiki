@@ -4,5 +4,8 @@ Lust die Weiterentwicklung von _Statify_ voranzutreiben?
 * [Flattr](https://flattr.com/t/1733733)
 * [Amazon](http://www.amazon.de/registry/wishlist/2U5I7F9649LOJ)
 
+Oder kauft eins meiner WordPress-Plugins:
+* wpSEO - [SEO für WordPress](https://wpseo.de)
+* Optimus - [Bildoptimierung für WordPress](https://optimus.io)
 
 Danke!
