@@ -10,7 +10,7 @@ Per Default protokolliert das Statistik-Plugin also 2 Wochen zurück, Einträge 
 
 ### Anzahl der Einträge in der Bestenliste
 
-Menge an Links, die in der Bestenliste (_Beste Quellen_, _Beste Inhalte_) dargestellt werden soll.
+Menge an Links, die in der Bestenliste (_Beste Quellen_, _Beste Inhalte_) dargestellt werden sollen.
 _3_ als Standardwert.
 
 
