@@ -1,4 +1,4 @@
-Anders als sonst: _Statify_ kommt ohne einer gewöhnlichen Seite mit Optionen aus. Plugin-Einstellungen lassen sich direkt im _Statify_-Widget über den Link "Konfigurieren" justieren. In der Plugin-Übersicht verfügt _Statify_ über den Link "Einstellungen", der als Sprungmarke zu Plugin-Optionen dient.
+Anders als sonst: _Statify_ kommt ohne einer gewöhnlichen Seite mit Optionen aus. Plugin-Einstellungen lassen sich direkt im _Statify_-Widget über den Link "Konfigurieren" justieren. In der Übersicht mit installierten Plugins verfügt _Statify_ über den Link "Einstellungen", der als Sprungmarke zu Plugin-Optionen dient.
 
 
 ### Zeitraum der Aufbewahrung
