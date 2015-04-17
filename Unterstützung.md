@@ -9,3 +9,7 @@ Oder kauft eins meiner WordPress-Plugins:
 * Optimus - [Bildoptimierung für WordPress](https://optimus.io)
 
 Danke!
+
+---
+
+Zurück zu: [[Wiki Home|Home]]
