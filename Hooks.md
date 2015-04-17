@@ -38,4 +38,4 @@ _Seit Statify 1.3.1_
 
 ---
 
-Weiter zu: [[Statify Hinweise|Hinweise]]
+Weiter zu: [[Hinweise zu Statify|Hinweise]]
