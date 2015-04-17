@@ -35,3 +35,7 @@ add_filter(
 ```
 
 _Seit Statify 1.3.1_
+
+---
+
+Weiter zu: [[Statify Hinweise|Hinweise]]
