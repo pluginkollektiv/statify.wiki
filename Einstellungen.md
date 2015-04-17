@@ -31,4 +31,4 @@ Für die korrekte Arbeitsweise der Funktion muss das Template _footer.php_ den F
 
 ---
 
-Weiter zu: [[Statify Hooks|Hooks]]
+Weiter zu: [[Hooks|Hooks]]
