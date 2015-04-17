@@ -6,4 +6,4 @@ Nach einer erfolgreichen Aktivierung des Plugins können verfügbare [[Statify E
 
 ---
 
-Weiter zu: [[Statify Einstellungen|Einstellungen]]
+Weiter zu: [[Einstellungen|Einstellungen]]
