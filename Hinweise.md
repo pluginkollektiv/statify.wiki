@@ -4,4 +4,4 @@
 
 ---
 
-Weiter zu: [[Häufige Fragen rund um Statify|Häufige-Fragen]]
+Weiter zu: [[Häufige Fragen|Häufige-Fragen]]
