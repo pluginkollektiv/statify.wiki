@@ -2,7 +2,6 @@
 
 * Feeds
 * Trackbacks
-* Robots
 * Suche
 * Vorschau
 * Aufrufe durch eingeloggte Nutzer
