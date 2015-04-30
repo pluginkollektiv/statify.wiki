@@ -1,11 +1,15 @@
 ### Welche Bereiche sind von der Zählung ausgenommen?
 
+Im Vergleich zu alternativen Statistik-Tools wie z.B. *Google Analytics* und *Piwik*, zählt *Statify* nicht unbedingt jeden Seitenaufruf mit. Folgende Bereiche bzw. Zustände werden seitens Plugin nicht berücksichtigt:
+
 * Feeds
 * Trackbacks
 * Suche
 * Vorschau
 * Aufrufe durch eingeloggte Nutzer
 * Fehlerseiten
+
+Mithilfe des Plugin-Hooks [[statify_skip_tracking|Hooks]] kann das Tracking der Seitenaufrufe manuell beeinflusst werden.
 
 
 ### Was ist der empfohlene Zeitraum für die Statistik?
