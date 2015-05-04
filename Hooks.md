@@ -3,7 +3,7 @@ Hooks (auch _Filter_ genannt) erlauben es dem Nutzer, den Funktionsumfang eines 
 
 ### statify_skip_tracking
 
-Benutzerdefinierte Steuerung der Zählung von Seitenaufrufen abhängig z.B. vom Seitentyp und/oder Nutzerrechten. Auf diese Weise lassen sich bestimmte Blogseiten von der Zählung ausschliessen.
+Benutzerdefinierte Steuerung der Zählung von Seitenaufrufen abhängig z.B. vom Seitentyp, Nutzerrechten, Browsertyp. Auf diese Weise lassen sich alle oder bestimmte Blogseiten von der Zählung ausschliessen.
 
 Beim Rückgabewert _true_ berücksichtigt _Statify_ die aktuell aufgerufene Blogseite _nicht_.
 
