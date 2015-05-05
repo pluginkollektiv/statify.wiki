@@ -2,7 +2,7 @@ _Statify_ kann jederzeit im offiziellen WordPress-Pluginverzeichnis heruntergela
 
 Alternativ erfolgt die Installation direkt in WordPress im Administrationsbereich "Plugins" → "Plugins hinzufügen": Nach _Statify_ suchen, auswählen, installieren.
 
-Nach einer erfolgreichen Aktivierung des Plugins können verfügbare [[Statify Einstellungen|Einstellungen]] definiert werden. Im Auslieferungszustand verfügt _Statify_ über vordefinierte Optionen, so dass der Betrieb automatisch aufgenommen wird.
+Nach der erfolgreichen Aktivierung des Plugins können verfügbare [[Statify Einstellungen|Einstellungen]] definiert werden. Im Auslieferungszustand verfügt _Statify_ über vordefinierte Optionen, so dass der Betrieb automatisch aufgenommen wird.
 
 ---
 
