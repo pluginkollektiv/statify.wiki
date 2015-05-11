@@ -1,4 +1,4 @@
-Hooks (auch _Filter_ genannt) erlauben es dem Nutzer, den Funktionsumfang eines WordPress-Plugins zu erweitern. Nachfolgende Hooks sind in _Statify_ hinterlegt und lassen sich via Code ansprechen bzw. steuern:
+Hooks erlauben es dem Nutzer, den Funktionsumfang eines WordPress-Plugins zu erweitern. Nachfolgende Hooks sind in _Statify_ hinterlegt und lassen sich via Code ansprechen bzw. steuern:
 
 
 ### statify_skip_tracking
