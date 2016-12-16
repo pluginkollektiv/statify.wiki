@@ -9,7 +9,7 @@ Im Vergleich zu alternativen Statistik-Tools wie z.B. *Google Analytics* und *Pi
 * Aufrufe durch eingeloggte Nutzer
 * Fehlerseiten
 
-Mithilfe des Plugin-Hooks [[statify_skip_tracking|Hooks]] kann das Tracking der Seitenaufrufe manuell beeinflusst werden.
+Mithilfe des Plugin-Hooks [`statify_skip_tracking`](Hooks) kann das Tracking der Seitenaufrufe manuell beeinflusst werden.
 
 
 ### Was ist der empfohlene Zeitraum für die Statistik?
