@@ -3,16 +3,16 @@ Hooks erlauben es dem Nutzer, den Funktionsumfang eines WordPress-Plugins zu erw
 
 ### statify_skip_tracking
 
-Benutzerdefinierte Steuerung der Zählung von Seitenaufrufen abhängig z.B. vom Seitentyp, Nutzerrechten, Browsertyp. Auf diese Weise lassen sich alle oder bestimmte Blogseiten von der Zählung ausschliessen.
+Benutzerdefinierte Steuerung der Zählung von Seitenaufrufen abhängig z.B. vom Seitentyp, Nutzerrechten, Browsertyp. Auf diese Weise lassen sich alle oder bestimmte Blogseiten von der Zählung ausschließen.
 
-Beim Rückgabewert _true_ berücksichtigt _Statify_ die aktuell aufgerufene Blogseite _nicht_.
+Beim Rückgabewert `true` berücksichtigt _Statify_ die aktuell aufgerufene Blogseite _nicht_.
 
 Exemplarischer Code:
 ```php
 add_filter(
     'statify_skip_tracking',
     function() {
-        if ( 1 == 1 ) {
+        if ( 1 === 1 ) {
             return true;
         }
 	
@@ -28,7 +28,7 @@ _Seit Statify 1.2.6_
 
 Anzeigesteuerung der Dashboard-Statistiken für Nicht-Administratoren. Der Zugriff auf das Dashboard-Widget mit WordPress-Statistiken kann punktuell pro Nutzer oder Nutzergruppe gewährt werden.
 
-Der Rückgabewert _true_ _erlaubt_ den Zugang zur Statistik. Das Bearbeiten der Plugin-Einstellungen im Widget bleibt weiterhin ausschließlich Anwendern mit der Benutzerrolle [edit_dashboard](https://codex.wordpress.org/Roles_and_Capabilities#edit_dashboard) vorbehalten.
+Der Rückgabewert `true` _erlaubt_ den Zugang zur Statistik. Das Bearbeiten der Plugin-Einstellungen im Widget bleibt weiterhin ausschließlich Anwendern mit der Benutzerrolle [edit_dashboard](https://codex.wordpress.org/Roles_and_Capabilities#edit_dashboard) vorbehalten.
 
 Exemplarischer Code:
 ```php
