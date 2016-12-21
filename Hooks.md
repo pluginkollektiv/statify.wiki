@@ -1,7 +1,7 @@
 Hooks erlauben es dem Nutzer, den Funktionsumfang eines WordPress-Plugins zu erweitern. Nachfolgende Hooks sind in _Statify_ hinterlegt und lassen sich via Code ansprechen bzw. steuern:
 
 
-### statify_skip_tracking
+### statify__skip_tracking
 
 Benutzerdefinierte Steuerung der Zählung von Seitenaufrufen abhängig z.B. vom Seitentyp, Nutzerrechten, Browsertyp. Auf diese Weise lassen sich alle oder bestimmte Blogseiten von der Zählung ausschließen.
 
@@ -10,7 +10,7 @@ Beim Rückgabewert `true` berücksichtigt _Statify_ die aktuell aufgerufene Blog
 Exemplarischer Code:
 ```php
 add_filter(
-    'statify_skip_tracking',
+    'statify__skip_tracking',
     function() {
         if ( 1 === 1 ) {
             return true;
