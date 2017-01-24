@@ -1,3 +1,5 @@
+Language: [[en|en Donate]], [[de|de Unterstützung]]
+
 Dass die professionelle und passionierte (Weiter)Entwicklung eines Plugins mit (Zeit)Aufwand verbunden ist, versteht sich von selbst und dürfte jedem Nutzer klar sein.
 
 Lust die Weiterentwicklung von _Statify_ voranzutreiben?
