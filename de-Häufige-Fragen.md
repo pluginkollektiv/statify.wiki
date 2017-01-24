@@ -21,6 +21,13 @@ Im Auslieferungszustand ist _Statify_ mit 2 Wochen als Zeitfenster versehen. In 
 
 Einige Plugin-Nutzer wünschen sich Erfassung weiterer Besucherdaten wie z.B. Gerätename und Auflösung. Da _Statify_ ausschließlich Seitenaufrufe und keine Besucher zählt, kommt die gewünschte Datenerfassung nicht in Frage.
 
----
+***
 
-Weiter zu: [[Unterstützung|Unterstützung]]
+# Sprungmarken
+ * [[Einstellungen|de Einstellungen]]
+ * [[Hinweise|de Hinweise]]
+ * [[Hooks|de Hooks]]
+ * [[Installation|de Installation]]
+ * [[Häufige-Fragen|de Häufige Fragen]]
+ * [[Unterstützung|de Unterstützung]]
+ * [[Versionsverlauf|de Versionsverlauf]]
