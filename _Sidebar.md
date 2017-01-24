@@ -6,7 +6,7 @@
  * [[Hinweise|de Hinweise]]
  * [[Hooks|de Hooks]]
  * [[Installation|de Installation]]
- * [[Häufige-Fragen|de Häufige Fragen]]
+ * [[Häufige Fragen|de Häufige Fragen]]
  * [[Unterstützung|de Unterstützung]]
  * [[Versionsverlauf|de Versionsverlauf]]
 
