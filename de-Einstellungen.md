@@ -29,6 +29,13 @@ _Statify 1.1_ wurde mit dem optional zuschaltbaren JavaScript-Tracking ausgestat
 
 Für die korrekte Arbeitsweise der Funktion muss das Template _footer.php_ den Funktionsaufruf [`wp_footer()`](https://codex.wordpress.org/Function_Reference/wp_footer) aufweisen (abhängig vom eingesetzten WordPress-Theme).
 
----
+***
 
-Weiter zu: [[Hooks|Hooks]]
+# Sprungmarken
+ * [[Einstellungen|de Einstellungen]]
+ * [[Hinweise|de Hinweise]]
+ * [[Hooks|de Hooks]]
+ * [[Installation|de Installation]]
+ * [[Häufige-Fragen|de Häufige Fragen]]
+ * [[Unterstützung|de Unterstützung]]
+ * [[Versionsverlauf|de Versionsverlauf]]
