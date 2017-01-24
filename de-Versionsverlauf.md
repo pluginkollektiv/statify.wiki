@@ -1,14 +1,14 @@
 Language: [[en|en Changelog]], [[de|de Versionsverlauf]]
 
-Das vollständige Änderungsprotokoll kann [hier](https://github.com/pluginkollektiv/statify/blob/master/CHANGELOG.md) gefunden werden.
+Das vollständige Änderungsprotokoll wird [hier](https://github.com/pluginkollektiv/statify/blob/master/CHANGELOG.md) bereitgestellt.
 
 ***
 
-# Jumping marks
- * [[Settings|en Settings]]
- * [[Notes|en Notes]]
- * [[Hooks|en Hooks]]
- * [[Installation|en Installation]]
- * [[FAQ|en FAQ]]
- * [[Donate|en Donate]]
- * [[Changelog|en Changelog]]
+# Sprungmarken
+ * [[Einstellungen|de Einstellungen]]
+ * [[Hinweise|de Hinweise]]
+ * [[Hooks|de Hooks]]
+ * [[Installation|de Installation]]
+ * [[Häufige-Fragen|de Häufige Fragen]]
+ * [[Unterstützung|de Unterstützung]]
+ * [[Versionsverlauf|de Versionsverlauf]]
