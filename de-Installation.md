@@ -1,3 +1,5 @@
+Language: [[en|en Installation]], [[de|de Installation]]
+
 _Statify_ kann jederzeit im offiziellen WordPress-Pluginverzeichnis heruntergeladen werden: [Download](https://de.wordpress.org/plugins/statify/)
 
 Alternativ erfolgt die Installation direkt in WordPress im Administrationsbereich "Plugins" → "Plugins hinzufügen": Nach _Statify_ suchen, auswählen, installieren.
