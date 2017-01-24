@@ -1,3 +1,5 @@
+Language: [[en|en Hooks]], [[de|de Hooks]]
+
 Hooks erlauben es dem Nutzer, den Funktionsumfang eines WordPress-Plugins zu erweitern. Nachfolgende Hooks sind in _Statify_ hinterlegt und lassen sich via Code ansprechen bzw. steuern:
 
 
