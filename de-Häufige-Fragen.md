@@ -1,3 +1,5 @@
+Language: [[en|en FAQ]], [[de|de Häufige Fragen]]
+
 ### Welche Bereiche sind von der Zählung ausgenommen?
 
 Im Vergleich zu alternativen Statistik-Tools wie z.B. *Google Analytics* und *Piwik*, zählt *Statify* nicht unbedingt jeden Seitenaufruf mit. Folgende Bereiche bzw. Zustände werden seitens Plugin nicht berücksichtigt:
