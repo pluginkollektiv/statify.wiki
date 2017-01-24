@@ -6,6 +6,13 @@ Lust die Weiterentwicklung von _Statify_ voranzutreiben?
 
 Danke!
 
----
+***
 
-Zurück zu: [[Wiki Home|Home]]
+# Sprungmarken
+ * [[Einstellungen|de Einstellungen]]
+ * [[Hinweise|de Hinweise]]
+ * [[Hooks|de Hooks]]
+ * [[Installation|de Installation]]
+ * [[Häufige-Fragen|de Häufige Fragen]]
+ * [[Unterstützung|de Unterstützung]]
+ * [[Versionsverlauf|de Versionsverlauf]]
