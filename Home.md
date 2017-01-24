@@ -1,8 +1,6 @@
 Welcome to the **Wiki of Statify** - the data protection-compliant, anonymous and compact statistics plugin for WordPress.
 
-_Statify_ does not need any cookies and hidden count pixels. Die Dashboard-Statistik greift auf momentane Daten der Datenbanktabelle zu (4 Minuten Zwischenspeicherung) und liefert somit den Live-Zustand der Seitenzugriffe aus. Ready for use in WordPress-Multisite.
-
-The Dashboard statistics accesses current data in the database table (4 minutes of temporary storage) and therefore provides the live state of the page accesses.
+_Statify_ does not need any cookies and hidden count pixels. The Dashboard statistics accesses current data in the database table (4 minutes of temporary storage) and therefore provides the live state of the page accesses. Ready for use in WordPress-Multisite.
 
 ***
 
