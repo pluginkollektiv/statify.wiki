@@ -4,9 +4,13 @@ _Statify_ kommt ohne jegliche Cookies und versteckte Zähl-Pixel aus. Die Dashbo
 
 Das Wiki hat die Aufgabe, Plugin-Nutzer bei der Installation, Einrichtung und Erweiterung des Plugins zu unterstützen.
 
-* [[Installation|Installation]]
-* [[Einstellungen|Einstellungen]]
-* [[Hooks|Hooks]]
-* [[Hinweise|Hinweise]]
-* [[Häufige Fragen|Häufige-Fragen]]
-* [[Unterstützung|Unterstützung]]
+***
+
+# Sprungmarken
+ * [[Einstellungen|de Einstellungen]]
+ * [[Hinweise|de Hinweise]]
+ * [[Hooks|de Hooks]]
+ * [[Installation|de Installation]]
+ * [[Häufige-Fragen|de Häufige Fragen]]
+ * [[Unterstützung|de Unterstützung]]
+ * [[Versionsverlauf|de Versionsverlauf]]
