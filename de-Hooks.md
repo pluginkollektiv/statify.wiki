@@ -40,6 +40,13 @@ add_filter(
 
 _Seit Statify 1.3.1_
 
----
+***
 
-Weiter zu: [[Hinweise|Hinweise]]
+# Sprungmarken
+ * [[Einstellungen|de Einstellungen]]
+ * [[Hinweise|de Hinweise]]
+ * [[Hooks|de Hooks]]
+ * [[Installation|de Installation]]
+ * [[Häufige-Fragen|de Häufige Fragen]]
+ * [[Unterstützung|de Unterstützung]]
+ * [[Versionsverlauf|de Versionsverlauf]]
