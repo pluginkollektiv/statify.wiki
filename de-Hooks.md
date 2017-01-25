@@ -2,9 +2,7 @@ Language: [[en|en Hooks]], [[de|de Hooks]]
 
 Hooks erlauben es dem Nutzer, den Funktionsumfang eines WordPress-Plugins zu erweitern. Nachfolgende Hooks sind in _Statify_ hinterlegt und lassen sich via Code ansprechen bzw. steuern:
 
-
 ### statify__skip_tracking
-
 Benutzerdefinierte Steuerung der Zählung von Seitenaufrufen abhängig z.B. vom Seitentyp, Nutzerrechten, Browsertyp. Auf diese Weise lassen sich alle oder bestimmte Blogseiten von der Zählung ausschließen.
 
 Beim Rückgabewert `true` berücksichtigt _Statify_ die aktuell aufgerufene Blogseite _nicht_.
@@ -23,11 +21,9 @@ add_filter(
 );
 ```
 
-_Seit Statify 1.2.6_
-
+_Implementierung: Statify 1.2.6_
 
 ### statify__user_can_see_stats
-
 Anzeigesteuerung der Dashboard-Statistiken für Nicht-Administratoren. Der Zugriff auf das Dashboard-Widget mit WordPress-Statistiken kann punktuell pro Nutzer oder Nutzergruppe gewährt werden.
 
 Der Rückgabewert `true` _erlaubt_ den Zugang zur Statistik. Das Bearbeiten der Plugin-Einstellungen im Widget bleibt weiterhin ausschließlich Anwendern mit der Benutzerrolle [edit_dashboard](https://codex.wordpress.org/Roles_and_Capabilities#edit_dashboard) vorbehalten.
@@ -40,7 +36,7 @@ add_filter(
 );
 ```
 
-_Seit Statify 1.3.1_
+_Implementierung: Statify 1.3.1_
 
 ***
 
