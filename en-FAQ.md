@@ -4,7 +4,7 @@ The online manual didn't answer all the questions? Perhaps the following answers
 
 ***
 
-### Which views are not tracked?
+### Which areas are excluded from counting?
 *Statify* does not count the following views:
 
 * feeds
