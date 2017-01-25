@@ -24,9 +24,9 @@ add_filter(
 _Implementation: Statify 1.2.6_
 
 ### statify__user_can_see_stats
-Anzeigesteuerung der Dashboard-Statistiken für Nicht-Administratoren. Der Zugriff auf das Dashboard-Widget mit WordPress-Statistiken kann punktuell pro Nutzer oder Nutzergruppe gewährt werden.
+Display control of the Dashboard statistics for non-administrators. The access to the Dashboard-Widget with WordPress statistics can be granted per user or user group.
 
-Der Rückgabewert `true` _erlaubt_ den Zugang zur Statistik. Das Bearbeiten der Plugin-Einstellungen im Widget bleibt weiterhin ausschließlich Anwendern mit der Benutzerrolle [edit_dashboard](https://codex.wordpress.org/Roles_and_Capabilities#edit_dashboard) vorbehalten.
+The return value `true` _allows_ access to the statistics. The editing of the plugin settings in the widget remains exclusively reserved for users with the user role [edit_dashboard](https://codex.wordpress.org/Roles_and_Capabilities#edit_dashboard).
 
 Code example:
 ```php
