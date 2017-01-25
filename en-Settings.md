@@ -18,11 +18,11 @@ In the active state the function provides a quick overview of the top placements
 
 
 ### Page tracking via JavaScript
-Ist im WordPress-Blog ein Caching-Plugin wie [Cachify](http://cachify.de) installiert, so kann _Statify_ die Seitenaufrufe (unter Umständen) nicht richtig protokollieren, da Blogseiten direkt aus dem Plugin-Cache und vorbei an _Statify_ ausgegeben werden.
+If a caching plugin such as [Cachify](http://cachify.de) is installed in the WordPress blog, _Statify_ can not correctly log the page calls (possibly) because blog pages are sent directly from the plugin cache and _Statify_ is bypassed.
 
-_Statify 1.1_ wurde mit dem optional zuschaltbaren JavaScript-Tracking ausgestattet: Ein präparierter JavaScript-Snippet injiziert sich in jede Blogseite und zeichnet Seitenaufrufe in erwarteter Form auf.
+_Statify 1.1_ is equipped with optional JavaScript tracking: A prepared JavaScript snippet is injected itself into each blog page and records page views in expected form.
 
-Für die korrekte Arbeitsweise der Funktion muss das Template _footer.php_ den Funktionsaufruf [`wp_footer()`](https://codex.wordpress.org/Function_Reference/wp_footer) aufweisen (abhängig vom eingesetzten WordPress-Theme).
+For the correct approach of the function, the template _footer.php_ must have the function call [`wp_footer()`](https://codex.wordpress.org/Function_Reference/wp_footer) (depending on the WordPress theme used).
 
 ***
 
