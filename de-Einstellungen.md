@@ -1,6 +1,6 @@
 Language: [[en|en Settings]], [[de|de Einstellungen]]
 
-Anders als sonst: _Statify_ kommt ohne eine gewöhnliche Options-Seite aus. Plugin-Einstellungen lassen sich direkt im _Statify_-Widget über den Link "Konfigurieren" justieren. In der Übersicht mit installierten Plugins verfügt _Statify_ über den Link "Einstellungen", der als Sprungmarke zu den Plugin-Optionen dient.
+Besonderheit: _Statify_ kommt ohne eine gewöhnliche Options-Seite aus. Plugin-Einstellungen lassen sich direkt im _Statify_-Widget über den Link "Konfigurieren" justieren. In der Übersicht mit installierten Plugins verfügt _Statify_ über den Link "Einstellungen", der als Sprungmarke zu den Plugin-Optionen dient.
 
 ### Zeitraum der Aufbewahrung
 Statistikdaten bewahrt _Statify_ lediglich für eine begrenzte Anzahl an Tagen auf: 2 Wochen sind als Standard festgelegt, Zeitintervalle bis zu einem Jahr sind als Option verfügbar.
