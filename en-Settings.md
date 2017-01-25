@@ -12,9 +12,10 @@ Amount of links to be displayed in the best list (_Top referers_, _Top targets_)
 _3_ as the default value.
 
 ### Entries in top lists only for today 
-Die in _Statify 0.8_ hinzugekommene Auswahlmöglichkeit reduziert die Anzeige der Einträge in _Bestenlisten_ auf den aktuellen Tag. Wichtig: Die gespeicherten Datensätze der Vortage gehen nicht verloren.
+The selectable option added in _Statify 0.8_ reduces the display of entries in _Bestlists_ to the current day. Important: The stored records of the previous days do not get lost.
 
-Im aktiven Zustand verschafft die Funktion einen schnellen Überblick über Top-Platzierungen des heutigen Tages. Abgeschaltet (Standard) listet das Plugin Bestwerte des Gesamtzeitraumes auf.
+In the active state the function provides a quick overview of the top placements of today. Switched off (default) the plugin lists the best values of the whole time period.
+
 
 ### Page tracking via JavaScript
 Ist im WordPress-Blog ein Caching-Plugin wie [Cachify](http://cachify.de) installiert, so kann _Statify_ die Seitenaufrufe (unter Umständen) nicht richtig protokollieren, da Blogseiten direkt aus dem Plugin-Cache und vorbei an _Statify_ ausgegeben werden.
