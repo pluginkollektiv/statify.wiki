@@ -4,7 +4,7 @@ _Statify_ can be downloaded from the official WordPress-Plugin-Page: [Download](
 
 Alternatively, the installation is done directly in WordPress in the "Plugins" administration area → "Adding plugins": Search for _Statify_, select, install.
 
-After the successful activation of the plugin, available [[Statify Settings | de Settings]] can be defined. In the delivery state, _Statify_ has predefined options so that the operations are automatically started.
+After the successful activation of the plugin, available [[Statify Settings|en Settings]] can be defined. In the delivery state, _Statify_ has predefined options so that the operations are automatically started.
 
 ***
 
