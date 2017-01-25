@@ -3,9 +3,9 @@ Language: [[en|en Settings]], [[de|de Einstellungen]]
 Characteristic: _Statify_ comes without an ordinary option page. Plugin settings can be adjusted directly in the _Statify_ widget using the "Configure" link. _Statify_ has the link "Settings" in the overview with installed plugins which serves as a jump to the plugin options.
 
 ### Period of data saving
-Statistikdaten bewahrt _Statify_ lediglich für eine begrenzte Anzahl an Tagen auf: 2 Wochen sind als Standard festgelegt, Zeitintervalle bis zu einem Jahr sind als Option verfügbar.
+_Statify_ keeps statistics data only for a restricted number of days: 2 weeks are set as default, time intervals up to one year are available as an option.
 
-Standardmäßig protokolliert das Statistik-Plugin also 2 Wochen. Einträge älteren Datums werden zugunsten der Datenbankschonung gelöscht. Dazu kontrolliert ein täglicher Cronjob das Alter des Datenbestandes und handelt bei Bedarf.
+By default, the statistics plugin records 2 weeks. Entries of older dates are deleted in favor of database size. For this purpose, a daily cronjob checks the age of the data stock and acts when required.
 
 ### Number of entries in top lists
 Menge an Links, die in der Bestenliste (_Beste Quellen_, _Beste Inhalte_) dargestellt werden sollen.
