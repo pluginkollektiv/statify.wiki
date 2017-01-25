@@ -8,8 +8,8 @@ _Statify_ keeps statistics data only for a restricted number of days: 2 weeks ar
 By default, the statistics plugin records 2 weeks. Entries of older dates are deleted in favor of database size. For this purpose, a daily cronjob checks the age of the data stock and acts when required.
 
 ### Number of entries in top lists
-Menge an Links, die in der Bestenliste (_Beste Quellen_, _Beste Inhalte_) dargestellt werden sollen.
-_3_ als Standardwert.
+Amount of links to be displayed in the best list (_Top referers_, _Top targets_).
+_3_ as the default value.
 
 ### Entries in top lists only for today 
 Die in _Statify 0.8_ hinzugekommene Auswahlmöglichkeit reduziert die Anzeige der Einträge in _Bestenlisten_ auf den aktuellen Tag. Wichtig: Die gespeicherten Datensätze der Vortage gehen nicht verloren.
