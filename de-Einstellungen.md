@@ -14,7 +14,7 @@ _3_ als Standardwert.
 ### Einträge in der Bestenliste nur von heute
 Die in _Statify 0.8_ hinzugekommene Auswahlmöglichkeit reduziert die Anzeige der Einträge in _Bestenlisten_ auf den aktuellen Tag. Wichtig: Die gespeicherten Datensätze der Vortage gehen nicht verloren.
 
-Im aktiven Zustand verschafft die Funktion einen schnellen Überblick über Top-Platzierungen des heutigen Tages. Abgeschaltet (Standard) listet das Plugin Bestwerte des Gesamtzeitraumes auf.
+Im aktiven Zustand verschafft die Funktion einen schnellen Überblick über die Top-Platzierungen des heutigen Tages. Abgeschaltet (Standard) listet das Plugin Bestwerte des Gesamtzeitraumes auf.
 
 ### Seitenzählung via JavaScript
 Ist im WordPress-Blog ein Caching-Plugin wie [Cachify](http://cachify.de) installiert, so kann _Statify_ die Seitenaufrufe (unter Umständen) nicht richtig protokollieren, da Blogseiten direkt aus dem Plugin-Cache und vorbei an _Statify_ ausgegeben werden.
