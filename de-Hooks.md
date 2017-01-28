@@ -7,7 +7,7 @@ Benutzerdefinierte Steuerung der Zählung von Seitenaufrufen abhängig z.B. vom 
 
 Beim Rückgabewert `true` berücksichtigt _Statify_ die aktuell aufgerufene Blogseite _nicht_.
 
-*Typ: Boolean*
+*Typ: Boolean*  
 *Implementierung: Statify 1.2.6*
 
 Exemplarischer Code:
@@ -29,7 +29,7 @@ Anzeigesteuerung der Dashboard-Statistiken für Nicht-Administratoren. Der Zugri
 
 Der Rückgabewert `true` _erlaubt_ den Zugang zur Statistik. Das Bearbeiten der Plugin-Einstellungen im Widget bleibt weiterhin ausschließlich Anwendern mit der Benutzerrolle [edit_dashboard](https://codex.wordpress.org/Roles_and_Capabilities#edit_dashboard) vorbehalten.
 
-*Typ: Boolean*
+*Typ: Boolean*  
 *Implementierung: Statify 1.3.1*
 
 Exemplarischer Code:
