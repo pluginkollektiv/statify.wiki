@@ -7,6 +7,9 @@ Customized control of page counting, e.g. for page type, user rights, browser ty
 
 With the return value `true` _Statify_ *does not* consider the currently called blog page.
 
+*Type: Boolean*  
+*Implementation: Statify 1.2.6*
+
 Code example:
 ```php
 add_filter(
@@ -21,12 +24,13 @@ add_filter(
 );
 ```
 
-_Implementation: Statify 1.2.6_
-
 ### statify__user_can_see_stats
 Display control of the Dashboard statistics for non-administrators. The access to the Dashboard-Widget with WordPress statistics can be granted per user or user group.
 
 The return value `true` _allows_ access to the statistics. The editing of the plugin settings in the widget remains exclusively reserved for users with the user role [edit_dashboard](https://codex.wordpress.org/Roles_and_Capabilities#edit_dashboard).
+
+*Type: Boolean*  
+*Implementation: Statify 1.3.1* 
 
 Code example:
 ```php
@@ -35,8 +39,6 @@ add_filter(
     '__return_true'
 );
 ```
-
-_Implementation: Statify 1.3.1_
 
 ***
 
