@@ -9,7 +9,7 @@
  * [[Häufige Fragen|de Häufige Fragen]]
  * [[Unterstützung|de Unterstützung]]
  * [[Versionsverlauf|de Versionsverlauf]]
- * [[Datenschutzkonform-mit-Statify%3F]]
+ * [[Datenschutzkonform|de Datenschutzkonform]]
 
 # [[English (Englisch)|Home]]
 
