@@ -34,10 +34,7 @@ The return value `true` _allows_ access to the statistics. The editing of the pl
 
 Code example:
 ```php
-add_filter(
-    'statify__user_can_see_stats',
-    '__return_true'
-);
+add_filter( 'statify__user_can_see_stats', '__return_true' );
 ```
 
 Specific for Editors:
