@@ -40,6 +40,13 @@ add_filter(
 );
 ```
 
+Specific for Editors:
+```php
+add_filter( 'statify__user_can_see_stats', current_user_can('edit_others_pages' ) );
+```
+
+More about Roles and there Capabilities can be found in the [Codex](https://codex.wordpress.org/Roles_and_Capabilities).
+
 ***
 
 # Jumping marks
