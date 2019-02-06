@@ -34,11 +34,15 @@ Der Rückgabewert `true` _erlaubt_ den Zugang zur Statistik. Das Bearbeiten der 
 
 Exemplarischer Code:
 ```php
-add_filter(
-    'statify__user_can_see_stats',
-    '__return_true'
-);
+add_filter( 'statify__user_can_see_stats', '__return_true' );
 ```
+
+Spezifisch für Redakteure:
+```php
+add_filter( 'statify__user_can_see_stats', current_user_can('edit_others_pages' ) );
+```
+
+Mehr Rollen und deren Rechte findest du im [Codex](https://codex.wordpress.org/Roles_and_Capabilities).
 
 ***
 
