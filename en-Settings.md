@@ -22,7 +22,7 @@ If a caching plugin such as [Cachify](http://cachify.de) is installed in the Wor
 
 _Statify 1.1_ is equipped with optional JavaScript tracking: A prepared JavaScript snippet is injected itself into each blog page and records page views in expected form.
 
-For the correct approach of the function, the template _footer.php_ must have the function call [`wp_footer()`](https://codex.wordpress.org/Function_Reference/wp_footer) (depending on the WordPress theme used).
+For the correct approach of the function, the template _footer.php_ must have the function call [`wp_footer()`](https://developer.wordpress.org/reference/functions/wp_footer/) (depending on the WordPress theme used).
 
 ***
 

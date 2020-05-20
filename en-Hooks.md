@@ -39,7 +39,7 @@ add_filter(
 
 Display control of the Dashboard statistics for non-administrators. The access to the Dashboard-Widget with WordPress statistics can be granted per user or user group.
 
-The return value `true` _allows_ access to the statistics. The editing of the plugin settings in the widget remains exclusively reserved for users with the user role [edit_dashboard](https://codex.wordpress.org/Roles_and_Capabilities#edit_dashboard).
+The return value `true` _allows_ access to the statistics. The editing of the plugin settings in the widget remains exclusively reserved for users with the user role [edit_dashboard](https://wordpress.org/support/article/roles-and-capabilities/#edit_dashboard).
 
 
 **Code example:**
@@ -52,7 +52,7 @@ add_filter( 'statify__user_can_see_stats', '__return_true' );
 add_filter( 'statify__user_can_see_stats', current_user_can('edit_others_pages' ) );
 ```
 
-More about Roles and there Capabilities can be found in the [Codex](https://codex.wordpress.org/Roles_and_Capabilities).
+More about Roles and there Capabilities can be found in the [Codex](https://wordpress.org/support/article/roles-and-capabilities/).
 
 ***
 
