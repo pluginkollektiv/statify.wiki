@@ -3,7 +3,6 @@
 # [[Deutsch (German)|de Home]]
 
  * [[Einstellungen|de Einstellungen]]
- * [[Hinweise|de Hinweise]]
  * [[Hooks|de Hooks]]
  * [[Installation|de Installation]]
  * [[Häufige Fragen|de Häufige Fragen]]
@@ -14,7 +13,6 @@
 # [[English (Englisch)|Home]]
 
  * [[Settings|en Settings]]
- * [[Notes|en Notes]]
  * [[Hooks|en Hooks]]
  * [[Installation|en Installation]]
  * [[FAQ|en FAQ]]
